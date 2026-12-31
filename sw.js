@@ -1,6 +1,6 @@
 // Offline copy of the app. The version comes from the build, so a new release replaces the old files.
 // Structures, progress and records live in IndexedDB and are never touched here.
-const VERSION = 'bb-5.7.0';
+const VERSION = 'bb-5.8.0';
 const FILES = ['./', './index.html', './viewer-source.txt', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 // A new version waits until the player chooses Install update. The first install starts at once.
 self.addEventListener('install', e => e.waitUntil(caches.open(VERSION).then(c => Promise.all(FILES.map(f => fetch(f, { cache: 'no-cache' }).then(r => { if (!r.ok) throw Error(f); return c.put(f, r); }))))));
