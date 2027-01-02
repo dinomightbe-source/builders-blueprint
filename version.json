@@ -1,3 +1,27 @@
 {
- "version": "5.8.0"
+ "version": "6.1.0",
+ "channel": "stable",
+ "notes": [
+  "Redstone setup: the exact slots, items and settings of every part, read from your file",
+  "Tap any crafter, hopper, dispenser, comparator or repeater to see how to set it",
+  "Materials list redstone components, building blocks and items to put inside separately",
+  "Anything the file does not say is marked as unknown"
+ ],
+ "history": [
+  {
+   "version": "6.1.0",
+   "date": "2027-01-01",
+   "title": "Redstone setup and smart inspection"
+  },
+  {
+   "version": "6.0.0",
+   "date": "2026-12-31",
+   "title": "Guided building (not published)"
+  },
+  {
+   "version": "5.8.0",
+   "date": "2026-12-31",
+   "title": "Reliability, undo, backups and one place for updates"
+  }
+ ]
 }
