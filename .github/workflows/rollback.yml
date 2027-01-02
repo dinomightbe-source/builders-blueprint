@@ -1,0 +1,25 @@
+# Run by hand: Actions, Prepare rollback, Run workflow. It only makes a branch. Merging it publishes the older version.
+name: Prepare rollback
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version to go back to, such as 5.8.0
+        required: true
+permissions:
+  contents: write
+jobs:
+  branch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - env:
+          V: ${{ inputs.version }}
+          REPO: ${{ github.server_url }}/${{ github.repository }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          bash .github/scripts/rollback.sh "$V"
+          echo "Open the pull request: $REPO/compare/main...rollback/${V#v}?expand=1" >> "$GITHUB_STEP_SUMMARY"

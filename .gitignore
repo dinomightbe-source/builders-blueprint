@@ -1,0 +1,9 @@
+# Private Builder's Blueprint data
+*.mcstructure
+*.mcworld
+*.mcpack
+*.mcaddon
+*.mctemplate
+*PRIVATE*
+Builders-Blueprint-backup-*.json
+textures/

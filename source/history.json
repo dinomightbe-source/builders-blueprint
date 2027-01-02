@@ -1,0 +1,17 @@
+[
+ {
+  "version": "6.1.0",
+  "date": "2027-01-01",
+  "title": "Redstone setup and smart inspection"
+ },
+ {
+  "version": "6.0.0",
+  "date": "2026-12-31",
+  "title": "Guided building (not published)"
+ },
+ {
+  "version": "5.8.0",
+  "date": "2026-12-31",
+  "title": "Reliability, undo, backups and one place for updates"
+ }
+]
